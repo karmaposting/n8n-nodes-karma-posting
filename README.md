@@ -1,6 +1,6 @@
 # n8n-nodes-karma-posting
 
-An n8n community node for [KARMA Posting](https://karmaposting.com), a social media tool that plans, writes and publishes a business's posts.
+[KARMA Posting](https://karmaposting.com) is an autonomous, industry-specific AI social media marketing (SMM) agent. Its Marketing Intelligence Engine analyzes business websites, products, services and audience needs to develop a personalized marketing strategy. KARMA independently plans weekly content, generates ideas, writes posts and creates branded visuals for 8 social platforms. It uses business context throughout the process and handles scheduled publishing after approval. The n8n node starts a workflow when a post is published, finds posts and saves post drafts.
 
 [Installation](#installation) · [Credentials](#credentials) · [Operations](#operations) · [Example workflows](#example-workflows) · [Resources](#resources)
 

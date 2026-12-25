@@ -1,7 +1,7 @@
 {
 	"name": "@karmaposting/n8n-nodes-karma-posting",
-	"version": "0.1.0",
-	"description": "n8n community node for KARMA Posting: react to published social media posts and save post drafts",
+	"version": "0.1.1",
+	"description": "Industry-specific AI SMM agent for autonomous marketing workflows",
 	"license": "MIT",
 	"homepage": "https://karmaposting.com",
 	"keywords": ["n8n-community-node-package", "karma-posting", "social-media"],
